@@ -1,5 +1,3 @@
-Quick and dirty reference for filetypes and they're respective purposes.
-
 <html><head></head><body>
 Suffix | Spelled-out name | Used by | What’s inside? | Typical role in a ROS 2 / AI-training pipeline
 -- | -- | -- | -- | --
