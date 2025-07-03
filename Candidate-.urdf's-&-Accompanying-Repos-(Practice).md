@@ -8,7 +8,7 @@
 
 
 
-- Husarion: This is family of robots that Bob found and it looks great too! The documentation is thorough and high quality. It even has hardware preassembled hardware bots that appear to be available for purchase off the website.
+- Husarion: This is family of robots that Bob found and it looks great too! The documentation is thorough and high quality. It even has preassembled bots that appear to be available for purchase off the website.
 
 > - Website: https://husarion.com/#robots
 > - Documentation & Tutorials: https://husarion.com/manuals/ ; 
