@@ -1,4 +1,3 @@
-<html><head></head><body>
 Suffix | Spelled-out name | Used by | What’s inside? | Typical role in a ROS 2 / AI-training pipeline
 -- | -- | -- | -- | --
 .urdf / .xacro | Unified Robot Description Format | ROS 1 & 2, MoveIt, RViz | Pure kinematics: links, joints, inertias, meshes. No physics or sensors. | Robot CAD → kinematic chain definition; convert or augment before serious simulation.
