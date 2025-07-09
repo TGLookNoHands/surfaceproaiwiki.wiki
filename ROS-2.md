@@ -10,7 +10,7 @@
 * Full Docs Repo: https://github.com/ros2/ros2_documentation
 
 * Jazzy
-> * Fully Supported On Ubuntu Jammy (Recommended) & Windows 10, Mac OS (Community Support)
+> * Fully Supported On Ubuntu Noble (Recommended) & Windows 10, Mac OS (Community Support)
 > * Documentation: https://docs.ros.org/en/jazzy/ ; https://github.com/ros2/ros2_documentation/tree/jazzy
 > * Tutorials & Client Libraries: https://docs.ros.org/en/jazzy/Tutorials.html
 > * How-To Guides: https://docs.ros.org/en/jazzy/How-To-Guides.html
@@ -19,7 +19,7 @@
 
 
 * Kilted
-> * Fully Supported On Ubuntu Jammy (Recommended) & Windows 10, Mac OS (Community Support)
+> * Fully Supported On Ubuntu Noble (Recommended) & Windows 10, Mac OS (Community Support)
 > * Documentation: https://docs.ros.org/en/kilted/
 > * Tutorials & Client Libraries: https://docs.ros.org/en/kilted/Tutorials.html
 > * How-To Guides: https://docs.ros.org/en/kilted/How-To-Guides.html
