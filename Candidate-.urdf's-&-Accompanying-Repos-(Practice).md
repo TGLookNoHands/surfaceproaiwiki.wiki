@@ -8,17 +8,25 @@
 
 
 
+- ROMR: "ROMR" stands for “ROS-based Open-source Mobile Robot" and it was designed primarily as an autonomous commercial transport robot for heavy loads. This one was found by Bob and seems to be a close match for what we eventually want the base of our robot to be like and, just like some of the other options on the list, it includes LIDAR. The hardware would likely be quite cheap to purchase but currently a fully built version doesn't appear to be available and although many of the parts are available off the shelf, some of them would need to be manufactured by us out of aluminum which might push the cost figure quite a bit north of the $1,500 USD figure quoted in the paper ($1,500 USD seems to be an estimated cost for the robot assuming no tooling/manufacturing costs for the metal components and assumes 2021-2022 component/materials pricing). The internals of the robot (the Arduino, Jetson, and ODrive) will also need to be set up and debugged. There is a github repo (no .urdf is available by default but one could be assembled from the Xacros in the repo for the various components) and an Arxiv paper available but the repo does not appear to have been substantially updated since the time the paper was published in 2023 and everything was written for older versions of ROS/Gazebo. Since this was a one-off research project, there is also almost no documentation to speak of outside of the paper and there is no community or company to reach out to for support. However, given the fabrication requirements, the fact that the software was designed to work with older versions of ROS 2 and Gazebo, and the lack of any additional documentation or support beyond the paper probably makes this a significantly more challenging and advanced option.
+
+> - Main Repo (Contains Xacros): https://github.com/LinusNEP/ROS-Mobile-Robot
+> - Main Paper: https://arxiv.org/abs/2210.01627
+
+
+
 - Husarion: This is family of robots that Bob found and it looks great too! The documentation is thorough and high quality. It even has preassembled bots that appear to be available for purchase off the website.
 
 > - Website: https://husarion.com/#robots
 > - Documentation & Tutorials: https://husarion.com/manuals/ ; 
-> - Main Repo:https://github.com/husarion/rosbot_ros
+> - Main Repo: https://github.com/husarion/rosbot_ros
 > - Panther/Lynx Repo: https://github.com/husarion/husarion_ugv_ros/
 > - Variations Available: ROSbot 3, ROSbot 3 Pro, ROSbot 3 XL, Husarion Panther, Husarion Lynx
 
 
 
 - Turtlebot 4: This is another great first learning project. It's very simple, is roomba-esque, and there is even a cheap hardware kit available for purchase off the shelf.
+
 > - Website: https://www.turtlebot.com/
 > - Hardware For Purchase: https://clearpathrobotics.com/turtlebot-4/
 > - Documentation & Tutorials: https://turtlebot.github.io/turtlebot4-user-manual/
