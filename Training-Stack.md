@@ -7,6 +7,6 @@
                    │  (tensor/JSON)                                 fine-tuning / RL
                    ▼
             ┌─────────────┐
-            │ GR00T N1 FM │  <—国产/ROS-bag-to-groot—►  groot_lerobot dataset
+            │ GR00T N1 FM │  <—ROS-bag-to-groot—►  groot_lerobot dataset
             │  (NGC cmd)  │
             └─────────────┘
