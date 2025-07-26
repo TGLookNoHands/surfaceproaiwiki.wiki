@@ -23,7 +23,7 @@ Track #2: Learning To Train & Deploy A Robotic AI Model (Turtlebot)
 
 > * **(6)** Learn and map out the operation stack for the basic robot
 
-> * **(7, Optional)** Order a Turtlebot, practice actually hooking up ROS 2 to it’s control systems, and try using our newly trained version of GR00T N1.5
+> * **(7, Optional)** Order a Turtlebot, practice actually hooking up ROS 2 to it’s control systems, and try using our newly trained version of GR00T N1.5 to control a Turtlebot in the real world
 ***
 Track #3: Building An Early Prototype (ROMR + Modifications)
 
