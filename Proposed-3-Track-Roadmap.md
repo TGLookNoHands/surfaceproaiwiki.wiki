@@ -5,7 +5,7 @@ Track #1: Building & Modifying a .urdf & Simplest Intro to ROS 2 (Linorobot)
 
 > * **(1)** Learn to add a powerbase, mechanical joints, wheels, etc... to Linorobot's pre-existing .urdf 
 
-> * **(2)** Research and figure out what the all steps are to start from a physical robot, capture physical data from it, and then use it to build an accurate .urdf and then practice that process by building a .urdf from scratch with some placeholder data 
+> * **(2)** Research and figure out what the all steps are to start from a physical robot, capture physical data from it, and use it to build an accurate .urdf and then practice that process by building a .urdf from scratch with some placeholder data 
 
 > * **(3)** Learn the basics of how to set up and use ROS 2 to control a robot in virtual
 ***
