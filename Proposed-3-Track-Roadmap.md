@@ -17,7 +17,7 @@ Track #2: Learning To Train & Deploy A Robotic AI Model (Turtlebot)
 
 > * **(3)** Use the pre-existing “off the shelf” Turtlebot .urdf to actually practice using ROS 2 to control a robot in Gazebo and how to send data, sensor messages, topics, actions, and commands back and forth between ROS 2 and Gazebo
 
-> * **(4)** Research the details of each step in process of training an instance of GR00T N1.5 and the decision that will need to be made along the way
+> * **(4)** Research the details of each step in process of training an instance of GR00T N1.5 and the decisions that will need to be made along the way
 
 > * **(5)** Practice actually training and troubleshooting an instance of GR00T N1.5 to control a simple robot in virtual and accomplish some basic computer vision tasks
 
