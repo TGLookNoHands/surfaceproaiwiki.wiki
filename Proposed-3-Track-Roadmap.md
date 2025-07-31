@@ -1,7 +1,7 @@
 ### 3 Track Approach
 
 ***
-Track #1: Building & Modifying a .urdf, Computer Vision & Validation, and Robotic Operation Stack (Frank & Jon, Linorobot)
+Track #1: Building & Modifying a .urdf, Computer Vision & Validation, and Robotic Operation Stack (Frank/Jon, Linorobot)
 
 > * **(1)** Learn to add a powerbase, mechanical joints, wheels, etc... to Linorobot's pre-existing .urdf
 
@@ -15,7 +15,7 @@ Track #1: Building & Modifying a .urdf, Computer Vision & Validation, and Roboti
 
 > * **(6)** Figure out what the all steps are going to need to be to start from a physical robot, capture physical data from it, use that data to build an accurate .urdf, and then practice that process by building a .urdf from scratch with some placeholder data
 ***
-Track #2: Learning to Control a Robot in Simulation, Training & & Deploying a Robotic AI Model (Don & Matthew, Turtlebot)
+Track #2: Learning to Control a Robot in Simulation, Training & & Deploying a Robotic AI Model (Don/Matthew, Turtlebot)
 
 > * **(1)** Learn how to set up and use ROS 2 Jazzy, Gazebo Harmonic, Gym-Gazebo2, and Gym-Ignition
 
