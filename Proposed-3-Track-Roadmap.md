@@ -29,8 +29,6 @@ Track #2: Learning to Control a Robot in Simulation, Training & & Deploying a Ro
 
 > * **(6)** Practice actually training and troubleshooting an instance of GR00T N1.5 to control a simple robot (Turtlebot) in virtual and accomplish some basic computer vision tasks
 ***
-Optional: After Tracks #1 & #2 are completed, order an actual physical Turtlebot, Don, Matthew, Frank & Jon together practice actually hooking up ROS 2 to it’s control systems, and try using our newly trained version of GR00T N1.5 to control a Turtlebot in the real world and then practice performing some basic RLHF fine tuning with the real world data collected
-***
 Track #3: Building an Early Prototype, Creating Renders to Solicit Funding (Bob & Engineer, OpenAMR + ROMR + Modifications)
 
 > * **(1)** Actually commit a living master list of desired robotic capabilities and tasks to paper that the whole team can reference and categorize them as short term/high priority,  medium term/less urgent, long term/advanced
